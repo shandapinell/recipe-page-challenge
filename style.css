@@ -1,0 +1,201 @@
+body {
+    background-color:antiquewhite;
+    color: hsl(30, 10%, 34%);
+  }
+  .attribution { font-size: 11px; text-align: center; }
+  .attribution a { color: hsl(228, 45%, 44%); }
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    min-height: 100vh;
+  }
+  .recipe-container {
+    background-color: white;
+    border-radius:10px;
+    width:50vw;
+    margin-bottom: 36px;
+  }
+  .recipe-text-content {
+    padding: 0 36px 36px 36px;
+    @media (max-width: 992px) {
+      padding: 24px;
+    }
+  }
+  .recipe-image-container {
+    padding: 36px 36px 0 36px;
+    @media (max-width: 992px) {
+      padding: 0;
+    }
+  }
+  .recipe-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    @media (max-width: 992px) {
+      border-radius: 0;
+    }
+  }
+  .recipe-title {
+    padding-top: 32px;
+    font-family: 'Young Serif', serif;
+    font-size: 48px;
+    color: hsl(24, 5%, 18%);
+    font-weight:400;
+    margin-bottom: 24px;
+    @media (max-width: 992px) {
+      font-size: 32px;
+      padding-top: 0;
+    }
+  }
+  .recipe-description {
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    padding-bottom: 24px;
+    color: hsl(30, 10%, 34%)
+  }
+  .recipe-content {
+    border-radius: 10px;
+    background-color: hsl(330, 100%, 98%);
+    color: hsl(332, 51%, 32%);
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 16px;
+  }
+  .prep-time {
+    font-family: 'Outfit', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 16px;
+  }
+  .prep-time-item {
+    margin-bottom: 8px;
+  }
+  .prep-time-label {
+    color: hsl(30, 10%, 34%);
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin-right: 4px;
+  }
+  .prep-time-value {
+    color: hsl(30, 10%, 34%);
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+  }
+  .ingredients-title {
+    color: hsl(14, 45%, 36%);
+    font-family: 'Young Serif', serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 16px;
+    margin-bottom: 16px;
+  }
+  .ingredients-list {
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: hsl(14, 45%, 36%);
+    list-style-type: disc;
+    padding-left: 20px;
+
+  }
+  .ingredients-item {
+    margin-bottom: 6px;
+  }
+  .ingredients-item-label {
+    color: hsl(30, 10%, 34%)
+  }
+  .divider {
+    border: 1px solid hsl(30, 18%, 87%);
+    margin: 36px 0;
+  }
+  .instructions-title {
+    color: hsl(14, 45%, 36%);
+    font-family: 'Young Serif', serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 16px;
+    margin-bottom: 16px;
+  }
+  .instructions-list {
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    list-style-type: decimal;
+    padding-left: 20px;
+  }
+  .instructions-item {
+    margin-bottom: 8px;
+    padding-left: 12px;
+    color: hsl(14, 45%, 36%);
+  }
+  .instructions-item-label {
+    color: hsl(30, 10%, 34%);
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin-right: 4px;
+  }
+  .instructions-item-value {
+    color: hsl(30, 10%, 34%);
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+  }
+  .nutrition-title {
+    color: hsl(14, 45%, 36%);
+    font-family: 'Young Serif', serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 16px;
+    margin-bottom: 16px;
+  }
+  .nutrition-description {
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 16px;
+  }
+  .nutrition-list {
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: hsl(30, 10%, 34%);
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+  .nutrition-item {
+    margin-bottom: 8px;
+    padding-left: 12px;
+    color: hsl(14, 45%, 36%);
+  }
+  .small-divider {
+    border: 1px solid hsl(30, 18%, 87%);
+    margin: 8px 0;
+  }
+  .nutrition-item-label {
+    width: 50%;
+    color: hsl(30, 10%, 34%);
+    font-family: 'Outfit', sans-serif;
+    margin: 0;
+    padding-left: 12px;
+  }
+  .nutrition-item-value {
+    color: hsl(14, 45%, 36%);
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    width: 50%;
+    margin: 0;
+  }
+  .nutrition-item {
+    display:flex;
+    width: 100%;
+  }
